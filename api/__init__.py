@@ -1,0 +1,1 @@
+"""BioToken FastAPI application."""
